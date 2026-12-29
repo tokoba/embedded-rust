@@ -1,8 +1,38 @@
-# Linux, WLS 環境用に LF で基本的には統一する
+# Linux / WSL / Windows 兼用: テキストファイルは基本的に LF + UTF-8 で統一する
 * text=auto eol=lf
-# bat, cmd ファイルは Windows 環境で動作するように CRLF が必要
+
+# シェルスクリプトは shebang 保護のため必ず LF
+*.sh text eol=lf
+
+# Windows 用スクリプト (Command Prompt / PowerShell) は CRLF
 *.bat text eol=crlf
 *.cmd text eol=crlf
+*.ps1 text eol=crlf
+*.psm1 text eol=crlf
+*.psd1 text eol=crlf
 
+# バイナリファイルは改行変換・diff の対象外
 *.png binary
 *.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.pdf binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.docx binary
+*.xlsx binary
+*.pptx binary
+*.zip binary
+*.gz binary
+*.tar binary
+*.wasm binary
+*.bin binary
+*.elf binary
+*.hex binary
+*.wav binary
+*.mp3 binary
+*.mp4 binary

@@ -24,6 +24,13 @@
     "editor.formatOnType": true,
     "editor.formatOnSaveMode": "file"
   },
+  "[bat]": {
+    "files.eol": "\r\n"
+  },
+  "[powershell]": {
+    "files.eol": "\r\n",
+    "files.encoding": "utf8bom"
+  },
   "files.eol": "\n",
   "files.encoding": "utf8",
   "editor.insertSpaces": true,
